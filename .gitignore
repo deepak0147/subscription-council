@@ -1,0 +1,32 @@
+# Your saved conversations: never publish these
+data/
+
+# Keys and local settings
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# JavaScript
+node_modules/
+dist/
+.vite/
+*.local
+npm-debug.log*
+
+# Logs, editors and operating systems
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
